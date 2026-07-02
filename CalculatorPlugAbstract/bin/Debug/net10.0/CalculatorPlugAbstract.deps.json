@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CalculatorPlugAbstract/1.0.0": {
+        "dependencies": {
+          "AbstractPluginsLib": "1.0.0"
+        },
+        "runtime": {
+          "CalculatorPlugAbstract.dll": {}
+        }
+      },
+      "AbstractPluginsLib/1.0.0": {
+        "runtime": {
+          "AbstractPluginsLib.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CalculatorPlugAbstract/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AbstractPluginsLib/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

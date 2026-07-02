@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\antigravity\\CalculatorPlug\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\imathoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\plugins\\moduloplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\plugins\\multiplicationplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\plugins\\subtractionplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\plugins\\powerplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\plugins\\factorialplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\plugins\\additionplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA63DA56-2968-B50C-D530-94ED8557468C}|CalculatorPlug.csproj|d:\\antigravity\\calculatorplug\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA63DA56-2968-B50C-D530-94ED8557468C}|CalculatorPlug.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAD7CA3A-D306-3183-8615-4B5805E7E801}|..\\InterfacePluginsLib\\InterfacePluginsLib.csproj|d:\\antigravity\\interfacepluginslib\\plugins\\logarithmplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MultiplicationPlugin.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\MultiplicationPlugin.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\Plugins\\MultiplicationPlugin.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\MultiplicationPlugin.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\Plugins\\MultiplicationPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:37:44.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SubtractionPlugin.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\SubtractionPlugin.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\Plugins\\SubtractionPlugin.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\SubtractionPlugin.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\Plugins\\SubtractionPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:37:42.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PowerPlugin.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\PowerPlugin.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\Plugins\\PowerPlugin.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\PowerPlugin.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\Plugins\\PowerPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:37:40.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ModuloPlugin.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\ModuloPlugin.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\Plugins\\ModuloPlugin.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\ModuloPlugin.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\Plugins\\ModuloPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:26:11.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LogarithmPlugin.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\LogarithmPlugin.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\Plugins\\LogarithmPlugin.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\LogarithmPlugin.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\Plugins\\LogarithmPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:26:10.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FactorialPlugin.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\FactorialPlugin.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\Plugins\\FactorialPlugin.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\FactorialPlugin.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\Plugins\\FactorialPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:26:09.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdditionPlugin.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\AdditionPlugin.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\Plugins\\AdditionPlugin.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\Plugins\\AdditionPlugin.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\Plugins\\AdditionPlugin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:26:07.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IMathOperation.cs",
+              "DocumentMoniker": "D:\\antigravity\\InterfacePluginsLib\\IMathOperation.cs",
+              "RelativeDocumentMoniker": "..\\InterfacePluginsLib\\IMathOperation.cs",
+              "ToolTip": "D:\\antigravity\\InterfacePluginsLib\\IMathOperation.cs",
+              "RelativeToolTip": "..\\InterfacePluginsLib\\IMathOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:25:43.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\antigravity\\CalculatorPlug\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\antigravity\\CalculatorPlug\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwDkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:24:50.251Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

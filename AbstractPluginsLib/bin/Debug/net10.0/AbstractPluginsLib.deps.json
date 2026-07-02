@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AbstractPluginsLib/1.0.0": {
+        "runtime": {
+          "AbstractPluginsLib.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AbstractPluginsLib/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

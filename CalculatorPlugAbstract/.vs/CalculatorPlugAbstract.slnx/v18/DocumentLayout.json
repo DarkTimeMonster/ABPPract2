@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\antigravity\\CalculatorPlugAbstract\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4EBF587-C5CA-6305-2984-9065E49943AA}|CalculatorPlugAbstract.csproj|d:\\antigravity\\calculatorplugabstract\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4EBF587-C5CA-6305-2984-9065E49943AA}|CalculatorPlugAbstract.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\subtractionpluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\powerpluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\multiplicationpluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\modulopluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\logarithmpluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\divisionpluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\additionpluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\plugins\\factorialpluginbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1652D8A5-9DBA-E004-A337-26F2C9427F06}|..\\AbstractPluginsLib\\AbstractPluginsLib.csproj|d:\\antigravity\\abstractpluginslib\\mathoperationbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SubtractionPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\SubtractionPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\SubtractionPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\SubtractionPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\SubtractionPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:38:40.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PowerPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\PowerPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\PowerPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\PowerPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\PowerPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:38:36.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MultiplicationPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\MultiplicationPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\MultiplicationPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\MultiplicationPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\MultiplicationPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:38:35.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModuloPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\ModuloPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\ModuloPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\ModuloPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\ModuloPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:38:34.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LogarithmPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\LogarithmPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\LogarithmPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\LogarithmPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\LogarithmPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:38:33.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DivisionPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\DivisionPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\DivisionPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\DivisionPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\DivisionPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:38:29.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdditionPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\AdditionPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\AdditionPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\AdditionPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\AdditionPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:27:55.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\antigravity\\CalculatorPlugAbstract\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\antigravity\\CalculatorPlugAbstract\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:27:28.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FactorialPluginBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\FactorialPluginBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\Plugins\\FactorialPluginBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\Plugins\\FactorialPluginBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\Plugins\\FactorialPluginBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T21:38:28.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MathOperationBase.cs",
+              "DocumentMoniker": "D:\\antigravity\\AbstractPluginsLib\\MathOperationBase.cs",
+              "RelativeDocumentMoniker": "..\\AbstractPluginsLib\\MathOperationBase.cs",
+              "ToolTip": "D:\\antigravity\\AbstractPluginsLib\\MathOperationBase.cs",
+              "RelativeToolTip": "..\\AbstractPluginsLib\\MathOperationBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:27:23.01Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

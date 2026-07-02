@@ -1,0 +1,11 @@
+D:\antigravity\InterfacePluginsLib\bin\Debug\net10.0\InterfacePluginsLib.deps.json
+D:\antigravity\InterfacePluginsLib\bin\Debug\net10.0\InterfacePluginsLib.dll
+D:\antigravity\InterfacePluginsLib\bin\Debug\net10.0\InterfacePluginsLib.pdb
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\InterfacePluginsLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\InterfacePluginsLib.AssemblyInfoInputs.cache
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\InterfacePluginsLib.AssemblyInfo.cs
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\InterfacePluginsLib.csproj.CoreCompileInputs.cache
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\InterfacePluginsLib.dll
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\refint\InterfacePluginsLib.dll
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\InterfacePluginsLib.pdb
+D:\antigravity\InterfacePluginsLib\obj\Debug\net10.0\ref\InterfacePluginsLib.dll

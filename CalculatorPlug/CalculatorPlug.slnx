@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../InterfacePluginsLib/InterfacePluginsLib.csproj" />
+  <Project Path="CalculatorPlug.csproj" />
+</Solution>
